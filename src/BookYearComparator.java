@@ -4,7 +4,8 @@ public class BookYearComparator implements Comparator<Book> {
 	
 	@Override
 	public int compare(Book bookA, Book bookB) {
-		return Integer.compare(bookA.datePublished, bookB.datePublished);
+		//Sorty year with newer books first
+		return Integer.compare(bookB.datePublished, bookA.datePublished);
 	}
 
 }
